@@ -265,7 +265,7 @@ class VideoProcessor(VideoProcessorBase):
 
             info = self._describe(face, match)
             known = info["name"] is not None
-            color = (0, 0, 255) if known else (0, 255, 0)
+            color = (0, 255, 0) if known else (0, 0, 255)
             label = f"{info['name']}" if known else "UNKNOWN"
             try:
                 if info["match_score"] is not None:
